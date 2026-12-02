@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "description": "Phalange's three public-record verticals in one server: restaurant inspections (live), nursing-home records and public-school data (dated extracts).",
+  "description": "Phalange's three public-record verticals in one server: restaurants, nursing homes, schools.",
   "name": "com.phalangeai/phalange",
   "packages": [
     {
